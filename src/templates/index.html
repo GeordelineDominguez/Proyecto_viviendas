@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estimador de viviendas</title>
+<style>
+ body{font-family:system-ui,sans-serif;background:#F3F9FD;color:#34495E;margin:0;padding:24px 16px}
+ main{max-width:560px;margin:auto;background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 18px #8ec5e833}
+ h1{margin-top:0;color:#2F6F9F;font-size:1.5rem}
+ form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+ label{display:flex;flex-direction:column;font-size:.9rem;gap:4px}
+ input,select{padding:9px;border:1px solid #C9DDEC;border-radius:8px;font-size:1rem}
+ button{grid-column:1/-1;padding:12px;border:0;border-radius:10px;background:#9FD8B4;color:#1F4D35;font-weight:700;font-size:1rem;cursor:pointer}
+ #resultado{margin-top:16px;padding:14px;border-radius:10px;background:#FDF0E6;min-height:1.4em;font-size:1.15rem}
+ a{color:#2F6F9F}
+</style>
+</head>
+<body>
+<main>
+ <h1>Estimador de precios de viviendas</h1>
+ <form id="f">
+  {% for campo, valores in opciones.items() %}
+  <label>{{ campo.replace('_',' ')|capitalize }}
+   <select name="{{ campo }}">{% for v in valores %}<option>{{ v }}</option>{% endfor %}</select>
+  </label>
+  {% endfor %}
+  {% set nombres = {'habitaciones':'Habitaciones','banos':'Baños','metros_cuadrados':'Metros cuadrados','antiguedad_anios':'Antigüedad (años)','parqueos':'Parqueos'} %}
+  {% set ejemplo = {'habitaciones':3,'banos':2,'metros_cuadrados':120,'antiguedad_anios':10,'parqueos':1} %}
+  {% for campo, r in rangos.items() %}
+  <label>{{ nombres[campo] }}
+   <input type="number" name="{{ campo }}" min="{{ r[0] }}" max="{{ r[1] }}" value="{{ ejemplo[campo] }}" required>
+  </label>
+  {% endfor %}
+  <button>Estimar precio</button>
+ </form>
+ <div id="resultado" aria-live="polite"></div>
+ <p><a href="/health">/health</a> · <a href="/summary">/summary</a></p>
+</main>
+<script>
+const f = document.getElementById('f'), out = document.getElementById('resultado');
+f.addEventListener('submit', async e => {
+  e.preventDefault();
+  const datos = Object.fromEntries(new FormData(f));
+  f.querySelectorAll('input').forEach(i => datos[i.name] = Number(i.value));
+  const r = await fetch('/predict', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(datos)});
+  const j = await r.json();
+  out.textContent = r.ok ? 'Precio estimado: RD$ ' + j.precio_estimado.toLocaleString('es-DO') : (j.errores || [j.error]).join('. ');
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+2026-12-10 00:16:30,334 | INFO | main | === Inicio del pipeline ===
+2026-12-10 00:16:30,337 | INFO | extract | Extraidas 281 filas y 11 columnas
+2026-12-10 00:16:30,348 | INFO | transform | Reporte de calidad: {'filas_originales': 281, 'duplicados_eliminados': 1, 'nulos_encontrados': {'habitaciones': 1, 'metros_cuadrados': 1, 'precio_dop': 1}, 'eliminadas_sin_precio': 1, 'eliminadas_invalidas': 0, 'valores_imputados': {'habitaciones': 1, 'metros_cuadrados': 1}, 'avisos_menos_de_15m2_por_habitacion': 10, 'filas_finales': 279}
+2026-12-10 00:16:30,356 | INFO | load | Guardadas 279 filas en viviendas.db (tabla viviendas_procesadas)
+2026-12-10 00:16:35,035 | INFO | visualize | Graficos guardados en visualizations
+2026-12-10 00:16:35,076 | INFO | train_model | Regresion Lineal: {'MAE': 1807782.33, 'RMSE': 2369017.992, 'R2': 0.914, 'MAE_cv': 1950514.019, 'RMSE_cv': 2545834.927, 'R2_cv': 0.874}
+2026-12-10 00:16:36,712 | INFO | train_model | Random Forest: {'MAE': 1621375.967, 'RMSE': 2113191.909, 'R2': 0.932, 'MAE_cv': 2020076.589, 'RMSE_cv': 2885758.337, 'R2_cv': 0.841}
+2026-12-10 00:16:36,713 | INFO | train_model | Modelo final: Regresion Lineal -> modelo_viviendas.pkl
+2026-12-10 00:16:36,714 | INFO | main | === Pipeline terminado correctamente ===
+2026-12-10 00:17:14,250 | INFO | main | === Inicio del pipeline ===
+2026-12-10 00:17:14,252 | INFO | extract | Extraidas 281 filas y 11 columnas
+2026-12-10 00:17:14,260 | INFO | transform | Reporte de calidad: {'filas_originales': 281, 'duplicados_eliminados': 1, 'nulos_encontrados': {'habitaciones': 1, 'metros_cuadrados': 1, 'precio_dop': 1}, 'eliminadas_sin_precio': 1, 'eliminadas_invalidas': 0, 'valores_imputados': {'habitaciones': 1, 'metros_cuadrados': 1}, 'avisos_menos_de_15m2_por_habitacion': 10, 'filas_finales': 279}
+2026-12-10 00:17:14,266 | INFO | load | Guardadas 279 filas en viviendas.db (tabla viviendas_procesadas)
+2026-12-10 00:17:15,882 | INFO | visualize | Graficos guardados en visualizations
+2026-12-10 00:17:15,916 | INFO | train_model | Regresion Lineal: {'MAE': 1807782.33, 'RMSE': 2369017.992, 'R2': 0.914, 'MAE_cv': 1950514.019, 'RMSE_cv': 2545834.927, 'R2_cv': 0.874}
+2026-12-10 00:17:17,489 | INFO | train_model | Random Forest: {'MAE': 1621375.967, 'RMSE': 2113191.909, 'R2': 0.932, 'MAE_cv': 2020076.589, 'RMSE_cv': 2885758.337, 'R2_cv': 0.841}
+2026-12-10 00:17:17,491 | INFO | train_model | Modelo final: Regresion Lineal -> modelo_viviendas.pkl
+2026-12-10 00:17:17,492 | INFO | main | === Pipeline terminado correctamente ===
+2026-12-10 00:17:19,144 | INFO | extract | Extraidas 281 filas y 11 columnas
+2026-12-10 00:17:19,153 | INFO | transform | Reporte de calidad: {'filas_originales': 281, 'duplicados_eliminados': 1, 'nulos_encontrados': {'habitaciones': 1, 'metros_cuadrados': 1, 'precio_dop': 1}, 'eliminadas_sin_precio': 1, 'eliminadas_invalidas': 0, 'valores_imputados': {'habitaciones': 1, 'metros_cuadrados': 1}, 'avisos_menos_de_15m2_por_habitacion': 10, 'filas_finales': 279}
+2026-12-10 00:17:19,156 | INFO | extract | Extraidas 281 filas y 11 columnas
+2026-12-10 00:17:19,162 | INFO | transform | Reporte de calidad: {'filas_originales': 281, 'duplicados_eliminados': 1, 'nulos_encontrados': {'habitaciones': 1, 'metros_cuadrados': 1, 'precio_dop': 1}, 'eliminadas_sin_precio': 1, 'eliminadas_invalidas': 2, 'valores_imputados': {'habitaciones': 1, 'metros_cuadrados': 1}, 'avisos_menos_de_15m2_por_habitacion': 10, 'filas_finales': 277}
+2026-12-10 00:17:19,173 | INFO | api | Prediccion: {'habitaciones': 3, 'banos': 2, 'metros_cuadrados': 120, 'antiguedad_anios': 10, 'parqueos': 1, 'zona': 'Naco', 'tipo_propiedad': 'Apartamento', 'estado_propiedad': 'Bueno'} -> 12886643.06
+2026-12-10 00:17:41,175 | INFO | main | === Inicio del pipeline ===
+2026-12-10 00:17:41,178 | INFO | extract | Extraidas 281 filas y 11 columnas
+2026-12-10 00:17:41,187 | INFO | transform | Reporte de calidad: {'filas_originales': 281, 'duplicados_eliminados': 1, 'nulos_encontrados': {'habitaciones': 1, 'metros_cuadrados': 1, 'precio_dop': 1}, 'eliminadas_sin_precio': 1, 'eliminadas_invalidas': 0, 'valores_imputados': {'habitaciones': 1, 'metros_cuadrados': 1}, 'avisos_menos_de_15m2_por_habitacion': 10, 'filas_finales': 279}
+2026-12-10 00:17:41,192 | INFO | load | Guardadas 279 filas en viviendas.db (tabla viviendas_procesadas)
+2026-12-10 00:17:42,999 | INFO | visualize | Graficos guardados en visualizations
+2026-12-10 00:17:43,053 | INFO | train_model | Regresion Lineal: {'MAE': 1298808.03, 'RMSE': 1678164.773, 'R2': 0.957, 'MAE_cv': 1167835.092, 'RMSE_cv': 1644619.061, 'R2_cv': 0.947}
+2026-12-10 00:17:44,761 | INFO | train_model | Random Forest: {'MAE': 1621375.967, 'RMSE': 2113191.909, 'R2': 0.932, 'MAE_cv': 2020076.589, 'RMSE_cv': 2885758.337, 'R2_cv': 0.841}
+2026-12-10 00:17:44,763 | INFO | train_model | Modelo final: Regresion Lineal -> modelo_viviendas.pkl
+2026-12-10 00:17:44,763 | INFO | main | === Pipeline terminado correctamente ===
+2026-12-10 00:17:45,941 | INFO | extract | Extraidas 281 filas y 11 columnas
+2026-12-10 00:17:45,950 | INFO | transform | Reporte de calidad: {'filas_originales': 281, 'duplicados_eliminados': 1, 'nulos_encontrados': {'habitaciones': 1, 'metros_cuadrados': 1, 'precio_dop': 1}, 'eliminadas_sin_precio': 1, 'eliminadas_invalidas': 0, 'valores_imputados': {'habitaciones': 1, 'metros_cuadrados': 1}, 'avisos_menos_de_15m2_por_habitacion': 10, 'filas_finales': 279}
+2026-12-10 00:17:45,952 | INFO | extract | Extraidas 281 filas y 11 columnas
+2026-12-10 00:17:45,959 | INFO | transform | Reporte de calidad: {'filas_originales': 281, 'duplicados_eliminados': 1, 'nulos_encontrados': {'habitaciones': 1, 'metros_cuadrados': 1, 'precio_dop': 1}, 'eliminadas_sin_precio': 1, 'eliminadas_invalidas': 2, 'valores_imputados': {'habitaciones': 1, 'metros_cuadrados': 1}, 'avisos_menos_de_15m2_por_habitacion': 10, 'filas_finales': 277}
+2026-12-10 00:17:46,004 | INFO | api | Prediccion: {'habitaciones': 3, 'banos': 2, 'metros_cuadrados': 120, 'antiguedad_anios': 10, 'parqueos': 1, 'zona': 'Naco', 'tipo_propiedad': 'Apartamento', 'estado_propiedad': 'Bueno'} -> 11866918.97
+2026-12-10 00:20:23,049 | INFO | api | Prediccion: {'habitaciones': 3, 'banos': 2, 'metros_cuadrados': 120, 'antiguedad_anios': 10, 'parqueos': 1, 'zona': 'Naco', 'tipo_propiedad': 'Apartamento', 'estado_propiedad': 'Bueno'} -> 11866918.97
+2026-12-10 00:20:30,690 | INFO | api | Prediccion: {'habitaciones': 3, 'banos': 2, 'metros_cuadrados': 120, 'antiguedad_anios': 10, 'parqueos': 1, 'zona': 'Alma Rosa', 'tipo_propiedad': 'Apartamento', 'estado_propiedad': 'Bueno'} -> 6646400.55
