@@ -1,0 +1,17 @@
+{
+  "filas_originales": 281,
+  "duplicados_eliminados": 1,
+  "nulos_encontrados": {
+    "habitaciones": 1,
+    "metros_cuadrados": 1,
+    "precio_dop": 1
+  },
+  "eliminadas_sin_precio": 1,
+  "eliminadas_invalidas": 0,
+  "valores_imputados": {
+    "habitaciones": 1,
+    "metros_cuadrados": 1
+  },
+  "avisos_menos_de_15m2_por_habitacion": 10,
+  "filas_finales": 279
+}
